@@ -1,0 +1,23 @@
+Figure_or_analysis	Script	Scope_or_provenance
+Fig1 / S1	01_Bulk_RNAseq_Integration/01_bulk_integration.R	Public bulk normalization/combat/PCA/limma (reconstructed)
+Fig1 / S1	02_WGCNA_Machine_Learning/02_WGCNA_candidates.R	WGCNA; MEturquoise; GO/KEGG; DEG/module intersection; actual STRING/cytoHubba export import (reconstructed)
+Fig1 / S1	02_WGCNA_Machine_Learning/02b_machine_learning.R	Feature selection and ROC example; verify actual algorithms and split (reconstructed)
+S1 longitudinal	03_Longitudinal_Analysis/03_longitudinal.R	Longitudinal trajectories; LMM; slope and sensitivity (existing script adapted)
+Early longitudinal archive	archive/DFU_MFAP4_MFAP5_longitudinal_earlier.R	Earlier existing script adjusted for paths and dependency handling
+Fig2 / S2	04_Clinical_RNAseq/04_clinical_bulk.R	Clinical RNA-seq PCA, DESeq2, GO/KEGG, GSEA, heatmap (reconstructed)
+Fig2 upstream optional	04_Clinical_RNAseq/04a_fastq_to_counts.sh	FASTQ/QC/alignment/counts only if matches actual workflow (reconstructed)
+Fig4 / scRNA QC	05_Single_Cell_Analysis/05_scRNA_preprocessing.R	Seurat QC, clustering, annotation, proportions, marker panels (reconstructed)
+Fig4 / S4	06_Pseudobulk_Functional_Scores/06_pseudobulk_scores.R	Donor pseudobulk differential expression, activation and cycle scores, MFAP index (reconstructed)
+Fig6 fibroblast	07_Fibroblast_Milo/07_fibroblast_milo.R	Fibroblast reclustering; Milo DA; c01 identity; program scores (reconstructed)
+Fig4 / Fig5 correlation / Fig6 IGF	08_CellChat/08_CellChat.R	CellChat group and donor communication, IGF pathways, reepithelialization correlation (reconstructed)
+Fig6 regulon	09_pySCENIC/09a_export_fibroblast.R	Export sparse matrix and sample annotation (reconstructed)
+Fig6 regulon	09_pySCENIC/09b_make_loom_h5ad.py	Convert expression into loom/h5ad (reconstructed)
+Fig6 regulon	09_pySCENIC/09c_pyscenic.sh	GRN inference, motif pruning, AUCell (reconstructed)
+Fig6 regulon	09_pySCENIC/09d_export_auc.py	Export AUC (reconstructed)
+Fig6 regulon	09_pySCENIC/10_SCENIC_analysis.R	RSS, AUC heatmap, TWIST1 association and prioritization components (reconstructed)
+Fig6 / in silico perturbation	10_CellOracle/11_CellOracle.py	Only modeled upstream TF perturbation; verify actual engine/parameters (reconstructed)
+Supplementary in silico perturbation	10_CellOracle/11b_perturbation_enrichment.R	Import actual KO statistics and enrichment; not simulated P values (reconstructed)
+Fig2–8 / supplemental functional assays	11_Experimental_Statistics/12_experimental_statistics.R	Quantification source tables and biological-replicate statistics (reconstructed)
+Fig2 upstream optional	04_Clinical_RNAseq/04b_featurecounts_to_matrix.py	Convert actual featureCounts matrix using verified gene and sample mapping (reconstructed)
+Fig4 raw 10x optional	05_Single_Cell_Analysis/05a_import_10x.R	Import actual sample-specific 10x raw counts
+Fig7 wound closure	11_Experimental_Statistics/12a_prepare_wound_closure.py	Calculate percent closure from paired baseline/serial area values

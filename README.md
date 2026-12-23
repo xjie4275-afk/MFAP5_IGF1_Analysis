@@ -1,4 +1,3 @@
-# MFAP5_IGF1_Analysis
 # MFAP4/MFAP5–TWIST1–IGF1 analysis in diabetic wound repair
 
 Computational workflow for the study of a fibroblast-associated MFAP4/MFAP5
@@ -25,6 +24,7 @@ No fabricated manuscript measurements or patient-level data are included.
 | [08_CellChat](08_CellChat/) | Group and donor networks, fibroblast/c01-to-basal IGF communication | R, CellChat |
 | [09_pySCENIC](09_pySCENIC/) | Sparse export, GRNBoost2, motif pruning, AUCell, RSS, TWIST1 activity | Python, Bash, R |
 | [10_CellOracle](10_CellOracle/) | Model-based TF perturbation and original perturbation result enrichment | Python, R |
+| [11_Experimental_Statistics](11_Experimental_Statistics/) | Biological-replicate statistics and serial wound closure conversion | Python, R |
 | [figures](figures/) | Replot selected panels from analysis source tables | R, ggplot2 |
 
 Each main script contains the actual computation, named input/output paths,

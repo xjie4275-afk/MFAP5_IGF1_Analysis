@@ -1,0 +1,14 @@
+# Starting environment, not a verified historical lockfile.
+name: mfap-pyscenic
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - numpy=1.23.5
+  - pandas=1.5
+  - scipy
+  - anndata=0.9
+  - loompy
+  - pyscenic=0.12.1
+  - pyarrow

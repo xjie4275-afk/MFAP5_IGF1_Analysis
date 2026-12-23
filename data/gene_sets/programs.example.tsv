@@ -1,0 +1,8 @@
+program	gene
+keratinocyte_activation	KRT6A
+keratinocyte_activation	KRT16
+keratinocyte_activation	KRT17
+cell_cycle	MKI67
+cell_cycle	CCNB1
+cell_cycle	BIRC5
+cell_cycle	CDC20

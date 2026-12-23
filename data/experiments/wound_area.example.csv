@@ -1,0 +1,5 @@
+replicate,group,time,area
+TEST_01,TestControl,0,100
+TEST_01,TestControl,7,50
+TEST_02,TestTreatment,0,80
+TEST_02,TestTreatment,7,20

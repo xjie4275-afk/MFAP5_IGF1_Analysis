@@ -1,0 +1,3 @@
+sample,donor,group,directory
+TEST_SAMPLE_01,TEST_DONOR_01,DFU_H,E:/path/to/filtered_feature_bc_matrix
+TEST_SAMPLE_02,TEST_DONOR_02,DFU_nH,E:/path/to/filtered_feature_bc_matrix2

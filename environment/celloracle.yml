@@ -1,0 +1,16 @@
+# Separate environment from pySCENIC; solve on actual platform and lock after test.
+name: mfap-celloracle
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - numpy<2
+  - pandas
+  - scipy
+  - anndata
+  - scanpy
+  - matplotlib
+  - pip
+  - pip:
+      - celloracle==0.18.0
